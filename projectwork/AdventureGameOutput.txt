@@ -1,0 +1,21 @@
+
+AdventureGame.py
+Ourput:
+
+
+Enter your name, adventurer: Samba
+Welcome, Samba, to the Pythin Adventure Game with GitHub Copilot!
+You find yourself at a crossroads. Do you want to enter the (1) Dense Forest or (2) Mysterious Cave? Enter 1 or 2 (or 'exit' to quit): 1
+You chose to enter the Dense Forest.
+As you walk deeper, you encounter a wild beast. Do you want to (1) Fight the beast, (2) Run away, or (3) Climb a tree for safety? Enter 1, 2, or 3: 1
+You bravely fought the beast and emerged victorious!
+Do you want to (1) Search the area for more loot, or (2) Open the treasure chest? Enter 1 or 2: 1
+You found a hidden stash of gems in the bushes!
+You find yourself at a crossroads. Do you want to enter the (1) Dense Forest or (2) Mysterious Cave? Enter 1 or 2 (or 'exit' to quit): 2
+You chose to enter the Mysterious Cave.
+Inside the cave, you find two tunnels. Do you want to go (1) Left or (2) Right? Enter 1 or 2: 1
+You went left and encountered a sleeping dragon.
+Do you want to (1) Sneak past the dragon, (2) Try to steal some treasure, or (3) Wake the dragon? Enter 1, 2, or 3: 2
+The dragon woke up and chased you out of the cave! You barely escaped with your life.
+You find yourself at a crossroads. Do you want to enter the (1) Dense Forest or (2) Mysterious Cave? Enter 1 or 2 (or 'exit' to quit): exit
+Thank you for playing! Goodbye!
